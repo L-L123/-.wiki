@@ -13,12 +13,12 @@
 1、 客户端Socket：首先调用Socket类的构造函数，以服务器的指定的IP地址或指定的主机名和指定的端口号为参数，创建一个Socket流，在创建Socket流的过程中包含了向服务器请求建立通讯连接的过程实现。
 
 　　//创建Socket 客户端对象
-　　Socket s = new Socket("127.0.0.1",6666);
+　　Socket s = new Socket("127.0.0.1",端口号);
 
 2、服务器端Socket：服务器端套接字并不定位具体的客户端套接字，而是处于等待连接的状态，实时监控网络状态，等待客户端的连接请求。
 
 　　//创建ServerSocket 服务器端对象。。
-　　ServerSocket ss = new ServerSocket(6666);
+　　ServerSocket ss = new ServerSocket(端口号);
 
 3、监听服务器连接：
 
