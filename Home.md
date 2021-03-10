@@ -1,10 +1,15 @@
 ## 设计思想：
-页面设计：文本域，编辑的文本框，滚动条，发送按钮
-
+### 页面设计：
+   客户端窗口：窗口头名，文本域，编辑的文本框，滚动条，发送按钮
+  
 ![](https://github.com/L-L123/image/blob/main/1614594911(1).png)
 
-文本域（显示）：JTextArea 文本框（编辑）：JTextField，滚动条JScrollPane，发送按钮：JButton
-
+### 客户端窗口：
+1. 文本域（显示）：JTextArea -->不能直接在文本框中编辑，只能显示内容
+1. 文本框（编辑）：JTextField-->编辑要发送的内容，**如果输入的为空，则提示不能为空**
+1. 滚动条JScrollPane-->文本域的内容较多时，可以上下调动
+1. 发送按钮：JButton-->点击按钮时发送文本框的内容**（实现监听）**
+  服务器窗口：文本域，按钮
 
 ## socket通信原理如下
 ![](https://github.com/L-L123/image/blob/main/UF_0HV~LFXYM%5D8%5B2FYXU%7B%5D1.png)
