@@ -23,7 +23,10 @@
 具体实现：在启动服务器的方法中（由一个客户端发送消息到多个客户端发送消息，**多线程问题**）
 *     1、创建一个serversocket对象，声明端口号  
 *     2、调用accept（）方法进入等待客户端连接状态 
-*     3、通过getinputstream（）方法读取客户端发送的信息
+*     3、通过getinputstream（）方法创建输入流使服务器可以得到客户端发送的消息
+客户端发送信息到服务器：
+*       1、创建一个socket对象，指定IP地址和端口号
+*       2、通过getOutputStream()方法创建创建输出流使客户端发送出消息到服务器
 1. 接受
 ![](https://github.com/L-L123/image/blob/main/receive.png)
 ## socket通信原理如下
