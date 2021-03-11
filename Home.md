@@ -20,8 +20,7 @@
 
 ![](https://github.com/L-L123/image/blob/main/send.png)
 1. 接受
- ![](https://github.com/L-L123/image/blob/main/)_~5(48IA%5BRCM4S%7DKI7K8L8.png)
-
+![](https://github.com/L-L123/image/blob/main/receive.png)
 ## socket通信原理如下
 ![](https://github.com/L-L123/image/blob/main/UF_0HV~LFXYM%5D8%5B2FYXU%7B%5D1.png)
 * 客户端向服务器发送请求可分为以下步骤：
