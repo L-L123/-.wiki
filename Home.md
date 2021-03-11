@@ -21,7 +21,7 @@
 ![](https://github.com/L-L123/image/blob/main/send.png)
 
 具体实现：在启动服务器的方法中（由一个客户端发送消息到多个客户端发送消息，**多线程问题**）
-* 1、创建一个serversocket对象，声明端口号  
+*     1、创建一个serversocket对象，声明端口号  
 *     2、调用accept（）方法进入等待客户端连接状态 
 *     3、通过getinputstream（）方法读取客户端发送的信息
 1. 接受
