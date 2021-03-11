@@ -10,7 +10,7 @@
 1. 滚动条JScrollPane-->文本域的内容较多时，可以上下调动
 1. 发送按钮：JButton-->点击按钮时发送文本框的内容**（实现监听）**
 ###   服务器窗口：文本域，按钮
-https://github.com/L-L123/image/blob/main/JO%6004Y2DA8GRQJHBIMPFW2X.png
+![](https://github.com/L-L123/image/blob/main/JO%6004Y2DA8GRQJHBIMPFW2X.png)
 
 文本域：显示连接上的客户端的信息
 按钮：开始按钮（点击按钮时，接受客户端连接并且时刻监听接受消息）停止按钮（不在接收消息）
@@ -18,6 +18,7 @@ https://github.com/L-L123/image/blob/main/JO%6004Y2DA8GRQJHBIMPFW2X.png
 通信过程：
 
 ![](https://github.com/L-L123/image/blob/main/(9GB8_JAFTT6YBZPUY9T7AR.png)
+
 ![](https://github.com/L-L123/image/blob/main/)_~5(48IA%5BRCM4S%7DKI7K8L8.png)
 
 ## socket通信原理如下
