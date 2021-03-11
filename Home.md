@@ -16,7 +16,7 @@
 按钮：开始按钮（点击按钮时，接受客户端连接并且时刻监听接受消息）停止按钮（不在接收消息）
 
 通信过程：
-
+客户端向服务器端发送消息，每个进程
 ![](https://github.com/L-L123/image/blob/main/(9GB8_JAFTT6YBZPUY9T7AR.png)
 
 ![](https://github.com/L-L123/image/blob/main/)_~5(48IA%5BRCM4S%7DKI7K8L8.png)
