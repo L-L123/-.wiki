@@ -19,10 +19,11 @@
 1. 点击服务器的开始按钮后，开始启动服务器，等待来自客户端的连接请求，当客户端连上之后开始传输数据到服务器上，实现有多个客户端的连接时用到多线程
 
 ![](https://github.com/L-L123/image/blob/main/send.png)
+
 具体实现：在启动服务器的方法中（由一个客户端发送消息到多个客户端发送消息，**多线程问题**）
-    1、创建一个serversocket对象，声明端口号  
-    2、调用accept（）方法进入等待客户端连接状态 
-    3、通过getinputstream（）方法读取客户端发送的信息
+* 1、创建一个serversocket对象，声明端口号  
+*     2、调用accept（）方法进入等待客户端连接状态 
+*     3、通过getinputstream（）方法读取客户端发送的信息
 1. 接受
 ![](https://github.com/L-L123/image/blob/main/receive.png)
 ## socket通信原理如下
