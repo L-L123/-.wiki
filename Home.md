@@ -15,6 +15,9 @@ https://github.com/L-L123/image/blob/main/JO%6004Y2DA8GRQJHBIMPFW2X.png
 文本域：显示连接上的客户端的信息
 按钮：开始按钮（点击按钮时，接受客户端连接并且时刻监听接受消息）停止按钮（不在接收消息）
 
+通信过程：
+![](https://github.com/L-L123/image/blob/main/(9GB8_JAFTT6YBZPUY9T7AR.png)
+
 ## socket通信原理如下
 ![](https://github.com/L-L123/image/blob/main/UF_0HV~LFXYM%5D8%5B2FYXU%7B%5D1.png)
 * 客户端向服务器发送请求可分为以下步骤：
